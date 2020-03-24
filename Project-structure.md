@@ -1,1 +1,33 @@
 # Project structure
+
+## Xcode project
+The project consists of a single Xcode project `xDrip` without a workspace. The project itself has 2 targets: `xDrip` (main application) and `xDripTests` (unit tests).
+
+### Project settings
+#### Supported platforms:
+* iOS.
+* iPadOS.
+* macOS (Catalyst).
+
+#### Deployment target:
+* 11.0 for iOS.
+* 11.0 for iPadOS.
+* 10.15 for macOS.
+
+#### Supported interface orientations:
+* Portrait.
+
+## Third-party dependency management
+Third-party dependencies are managed by Swift Package Manager. If any dependencies are not available via SPM, they are added manually.
+
+## Project folder structure
+The project consists of 3 folder:
+* `xDrip` (application logic).
+* `xDripTests` (unit tests).
+* `Frameworks` (manually added frameworks).
+
+`xDripTests` folders and files should completely reflect the `xDrip` folder, because unit tests are created for each `swift` file separately.
+
+`xDrip` folder structure:
+* `Scenes`. Here lies the main UI structure of the application, where each scene is a Clean Swift scene.
+* 
