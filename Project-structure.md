@@ -26,7 +26,7 @@ The project consists of 3 folder:
 * `xDripTests` (unit tests).
 * `Frameworks` (manually added frameworks).
 
-`xDripTests` folders and files should completely reflect the `xDrip` folder, because unit tests are created for each `swift` file separately.
+`xDripTests` folders and files should completely reflect the `xDrip` folder, because unit tests are created for each `.swift` file separately.
 
 `xDrip` folder structure:
 * `Scenes`. Here lies the main UI structure of the application, where each scene is a Clean Swift scene.
@@ -37,3 +37,13 @@ The project consists of 3 folder:
 * `Extensions`. Different system classes extensions.
 * `ApplicationSupport`. `Info.plist`, `AppDelegate`, CI configuration, entitlements etc.
 * `Resources`. Images, colors, localization.
+
+## Resources
+### Images
+All the images are located in `Assets.xcassets`, grouped by subfolders. There are different images defined for dark theme and light theme.
+
+### Colors
+All the colors are created as named colors in `Assets.xcassets` in `Colors` subfolder. This is the only source of colors in the application. They are different for light and dark themes.
+
+### Localization
+Localization is automated with a `node.js` script (see `localization/update_localization.js`. During build time it automatically parses contents of a Google spreadsheet to a set of `Localizable.strings`.
