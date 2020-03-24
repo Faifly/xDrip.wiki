@@ -30,4 +30,10 @@ The project consists of 3 folder:
 
 `xDrip` folder structure:
 * `Scenes`. Here lies the main UI structure of the application, where each scene is a Clean Swift scene.
-* 
+* `Services`. Networking, database and sensors communication logic.
+* `Model`. Database entities and other general models.
+* `Controllers`. Specific logic controllers, e.g. `ApplicationLaunchController` or `DatabaseController`.
+* `Components`. Reused atomic UI components.
+* `Extensions`. Different system classes extensions.
+* `ApplicationSupport`. `Info.plist`, `AppDelegate`, CI configuration, entitlements etc.
+* `Resources`. Images, colors, localization.
