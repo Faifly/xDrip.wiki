@@ -5,5 +5,5 @@
   * [Code style](https://github.com/Faifly/xDrip/wiki/Code-style)
   * [Unit tests](https://github.com/Faifly/xDrip/wiki/Unit-tests)
   * [CI](https://github.com/Faifly/xDrip/wiki/CI)
-  * [Development process](https://github.com/Faifly/xDrip/wiki/Development-FAQ)
+  * [Development FAQ](https://github.com/Faifly/xDrip/wiki/Development-FAQ)
 * [Contacts](https://github.com/Faifly/xDrip/wiki/Contacts)
