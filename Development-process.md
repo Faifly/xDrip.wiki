@@ -1,1 +1,6 @@
-# Here lies the development process
+# Table of contents
+* [Project structure]()
+* [Architecture]()
+* [Code style]()
+* [Unit tests]()
+* [CI]()
