@@ -1,6 +1,6 @@
 # Table of contents
-* [Project structure]()
-* [Architecture]()
-* [Code style]()
-* [Unit tests]()
-* [CI]()
+* [Project structure](https://github.com/Faifly/xDrip/wiki/Project-structure)
+* [Architecture](https://github.com/Faifly/xDrip/wiki/Architecture)
+* [Code style](https://github.com/Faifly/xDrip/wiki/Code-style)
+* [Unit tests](https://github.com/Faifly/xDrip/wiki/Unit-tests)
+* [CI](https://github.com/Faifly/xDrip/wiki/CI)
