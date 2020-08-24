@@ -29,6 +29,19 @@ Table of contents:
 
 ## Common steps
 
+### Apple ID
+Regardless of whether you will use the free approach or the paid approach, you will need an Apple ID. If you don't have it yet, please go [here](https://appleid.apple.com/account#!&page=create) and create an account.
+
+### Free approach
+To be written
+
+### Paid approach
+To be written
+
+### Next steps
+
+After you finished setting up your development account, you can proceed to platform-specific steps below.
+
 ## Windows steps
 To be written.
 
@@ -43,3 +56,14 @@ Double click to open it. A pop-up will appear. Drag and drop `Impactor` into the
 
 
 You might see a couple of prompts, just accept them and `Cydia impactor` will open.
+
+
+Connect your device via a USB cable. In a couple of seconds it should be displayed in `Cydia impactor`:
+
+
+Don't click `Start` button right away. At first, you need to drag & drop `xDrip.ipa` onto `Impactor`:
+
+
+The application will ask you your Apple ID account and password. If you have enabled two-factor authentication for your account, you need to go to [Apple ID management page](https://appleid.apple.com/account/manage) create an application specific password. To do that, click `Generate password...` button. You will see a pop-up where you should input the name of your application. Just type `Impactor` and click `Create`. You will see another pop-up with the password. Don't forget to copy it and save it somewhere, because you won't be able to see it anymore.
+
+If you have done everything correctly, the application will be installed on your iOS device and you should now be able to use xDrip!
