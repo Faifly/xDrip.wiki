@@ -56,44 +56,44 @@ After downloading all the requirements, go to your downloads folder and find `Cy
 
 Double click to open it. A pop-up will appear. Drag and drop `Impactor` into the `Application` folder. This will install `Cydia impactor` into your `Applications` folder.
 
-![](files/impactor_installation_2.png)
+<img src="files/impactor_installation_2.png" width="400"/>
 
 
 You might see a couple of prompts, just accept them and `Cydia impactor` will open.
 
-![](files/impactor_installation_3.png)
+<img src="files/impactor_installation_3.png" width="400"/>
 
 
 Connect your device via a USB cable. In a couple of seconds it should be displayed in `Cydia impactor`:
 
-![](files/impactor_installation_4.png)
+<img src="files/impactor_installation_4.png" width="400"/>
 
 
 Don't click `Start` button right away. At first, you need to drag & drop `xDrip.ipa` onto `Impactor`:
 
-![](files/impactor_installation_12.gif)
+<img src="files/impactor_installation_12.gif" width="400"/>
 
 
 The application will ask you your Apple ID account and password.
 
 If you have enabled two-factor authentication for your account, you need to go to [Apple ID management page](https://appleid.apple.com/account/manage) and create an application specific password. To do that, click `Generate password...` button:
 
-![](files/impactor_installation_6.png)
+<img src="files/impactor_installation_6.png" width="400"/>
 
 
 You will see a pop-up where you should input the name of your application:
 
-![](files/impactor_installation_7.png)
+<img src="files/impactor_installation_7.png" width="400"/>
 
 
 Just type `Impactor` and click `Create`:
 
-![](files/impactor_installation_8.png)
+<img src="files/impactor_installation_8.png" width="400"/>
 
 
 You will see another pop-up with the password:
 
-![](files/impactor_installation_9.png)
+<img src="files/impactor_installation_9.png" width="400"/>
 
 
 Don't forget to copy it and save it somewhere, because you won't be able to see it again.
