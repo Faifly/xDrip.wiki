@@ -51,6 +51,7 @@ To be written.
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
 
+<img src="files/impactor_installation_1.png" width="100" />
 ![](files/impactor_installation_1.png | width=100)
 
 
