@@ -5,6 +5,7 @@ This is the easiest method to install the iOS version of xDrip.
 Table of contents:
 * [General information](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#General-information).
 * [Requirements](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Requirements).
+* [Common steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Common-steps).
 * [Windows steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Windows-steps).
 * [Linux steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Linux-steps).
 * [macOS steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#macOS-steps).
@@ -26,6 +27,8 @@ Table of contents:
   * [Linux 64bit](https://cydia.saurik.com/api/latest/5).
   * [Linux 32bit](https://cydia.saurik.com/api/latest/4).
 
+## Common steps
+
 ## Windows steps
 To be written.
 
@@ -33,4 +36,10 @@ To be written.
 To be written.
 
 ## macOS steps
-To be written.
+After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
+
+
+Double click to open it. A pop-up will appear. Drag and drop `Impactor` into the `Application` folder. This will install `Cydia impactor` into your `Applications` folder.
+
+
+You might see a couple of prompts, just accept them and `Cydia impactor` will open.
