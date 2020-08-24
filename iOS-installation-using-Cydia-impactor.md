@@ -50,20 +50,52 @@ To be written.
 
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
+
 ![](files/impactor_installation_1.png)
 
+
 Double click to open it. A pop-up will appear. Drag and drop `Impactor` into the `Application` folder. This will install `Cydia impactor` into your `Applications` folder.
+
+![](files/impactor_installation_2.png)
 
 
 You might see a couple of prompts, just accept them and `Cydia impactor` will open.
 
+![](files/impactor_installation_3.png)
+
 
 Connect your device via a USB cable. In a couple of seconds it should be displayed in `Cydia impactor`:
+
+![](files/impactor_installation_4.png)
 
 
 Don't click `Start` button right away. At first, you need to drag & drop `xDrip.ipa` onto `Impactor`:
 
+![](files/impactor_installation_12.gif)
 
-The application will ask you your Apple ID account and password. If you have enabled two-factor authentication for your account, you need to go to [Apple ID management page](https://appleid.apple.com/account/manage) and create an application specific password. To do that, click `Generate password...` button. You will see a pop-up where you should input the name of your application. Just type `Impactor` and click `Create`. You will see another pop-up with the password. Don't forget to copy it and save it somewhere, because you won't be able to see it again.
+
+The application will ask you your Apple ID account and password.
+
+If you have enabled two-factor authentication for your account, you need to go to [Apple ID management page](https://appleid.apple.com/account/manage) and create an application specific password. To do that, click `Generate password...` button:
+
+![](files/impactor_installation_6.png)
+
+
+You will see a pop-up where you should input the name of your application:
+
+![](files/impactor_installation_7.png)
+
+
+Just type `Impactor` and click `Create`:
+
+![](files/impactor_installation_8.png)
+
+
+You will see another pop-up with the password:
+
+![](files/impactor_installation_9.png)
+
+
+Don't forget to copy it and save it somewhere, because you won't be able to see it again.
 
 If you have done everything correctly, the application will be installed on your iOS device and you should now be able to use xDrip!
