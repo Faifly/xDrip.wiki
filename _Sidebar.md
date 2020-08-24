@@ -1,4 +1,8 @@
 * [Project description](https://github.com/Faifly/xDrip/wiki/Project-description)
+* [Installation instructions](https://github.com/Faifly/xDrip/wiki/Installation-instructions)
+  * [macOS](https://github.com/Faifly/xDrip/wiki/macOS-installation-instruction)
+  * [iOS using Cydia impactor](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor)
+  * [iOS using Xcode](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode)
 * [Development process](https://github.com/Faifly/xDrip/wiki/Development-process)
   * [Project structure](https://github.com/Faifly/xDrip/wiki/Project-structure)
   * [Architecture](https://github.com/Faifly/xDrip/wiki/Architecture)
