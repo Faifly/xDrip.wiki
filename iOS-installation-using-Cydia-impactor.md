@@ -50,7 +50,7 @@ To be written.
 
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
-
+![](files/impactor_installation_1.png)
 
 Double click to open it. A pop-up will appear. Drag and drop `Impactor` into the `Application` folder. This will install `Cydia impactor` into your `Applications` folder.
 
