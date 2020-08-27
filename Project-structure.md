@@ -15,7 +15,8 @@ The project consists of a single Xcode project `xDrip` without a workspace. The 
 * 10.15 for macOS.
 
 #### Supported interface orientations:
-* Portrait.
+* iPhone: portrait only.
+* iPad: portrait & landscape.
 
 ## Third-party dependency management
 Third-party dependencies are managed by Swift Package Manager. If any dependencies are not available via SPM, they are added manually.
@@ -46,4 +47,4 @@ All the images are located in `Assets.xcassets`, grouped by subfolders. There ar
 All the colors are created as named colors in `Assets.xcassets` in `Colors` subfolder. This is the only source of colors in the application. They are different for light and dark themes.
 
 ### Localization
-Localization is automated with a `node.js` script (see `localization/update_localization.js`. During build time it automatically parses contents of a Google spreadsheet to a set of `Localizable.strings`.
+Localization is automated with a `node.js` script (see `localization/update_localization.js`. During build time it automatically parses contents of a Google spreadsheet to a set of `Localizable.strings`. If you need to add some localization, please contact us.
