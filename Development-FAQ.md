@@ -8,13 +8,16 @@
 - Put labels.
 - Mark all the checkboxes with `[x]` (but first verify you've done it).
 - Create a PR.
-- Wait for a CI check to complete. If it failed, resolve it.
 
 ## How to add another screen/view controller/page?
-TBD
+Each screen should correspond to a clean swift's scene. A new one should be created from Xcode's custom file templates, which can be found [here](https://github.com/Faifly/xDrip/wiki/Architecture). All the UI should be defined in scene's `.xib` file.
 
 ## How to add a third-party dependency?
-TBD
+Third party dependencies should be connected only with the help of Swift Package Manager. If a dependency is not available through SPM, either find an alternative or connect it manually.
 
-## How to add another sensor support?
-TBD
+## How to add another transmitter support?
+Adding another transmitter is not pipelined and a lot of details should be accounted:
+1. Add your device to `CGMDeviceType` enum.
+2. Make it available as an option in `SettingsTransmitter` scene and `InitialSetupTransmitterTypeViewController`.
+3. Implement a new bluetooth service, which adopts `CGMBluetoothService` protocol.
+4. Make sure that the new bluetooth service is properly injected when needed.
