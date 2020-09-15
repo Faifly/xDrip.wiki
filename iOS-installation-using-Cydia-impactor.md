@@ -47,8 +47,6 @@ After you finished setting up your development account, you can proceed to platf
 Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads folder for this guide.
 You’ll find a zip file with a name beginning with “Impactor”.  Right-click on it and select Extract All.
 
-https://spike-app.com/wp-content/uploads/2019/04/ImpactorWindows01.jpg
-
 ## Linux steps
 To be written.
 
