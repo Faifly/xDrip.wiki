@@ -9,6 +9,7 @@ Table of contents:
 * [Windows steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Windows-steps).
 * [Linux steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Linux-steps).
 * [macOS steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#macOS-steps).
+* [Cydia Impactor common steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#cydia-impactor-common-steps)
 
 ## General information
 
@@ -67,7 +68,7 @@ In most cases, Windows will notify you that the publisher has not yet been verif
 <img src="files/ImpactorWindows04.jpg" width="400"/>
 
 
-Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Common-steps).
+Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#cydia-impactor-common-steps).
 
 ## Linux steps
 (Ubuntu 18.04 has been used for this guide)
@@ -89,7 +90,7 @@ Inside you’ll find the Cydia Impactor’s executable file. Double click to ope
 <img src="files/ImpactorLinux3.png" width="400"/>
 
 
-Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Common-steps).
+Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#cydia-impactor-common-steps).
 
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
