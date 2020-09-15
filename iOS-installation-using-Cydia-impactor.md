@@ -49,24 +49,24 @@ Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads f
 
 You’ll find a zip file with a name beginning with “Impactor”.  Right-click on it and select Extract All.
 
-<img src="files/ImpactorWindows01.jpg" width="600"/>
+<img src="files/ImpactorWindows01.jpg" width="400"/>
 
 
 A small popup will now appear. Press the Extract button.
 
-<img src="files/ImpactorWindows02.jpg" width="600"/>
+<img src="files/ImpactorWindows02.jpg" width="400"/>
 
 
 Windows should automatically open the extracted Cydia Impactor’s folder but if not just double click the newly created folder next to the Cydia Impactor’s zip file you downloaded earlier. Once you’re inside the extracted Cydia Impactor’s folder, double click the application’s file to open it, the one with the wrench icon.
 
 
-<img src="files/ImpactorWindows03.jpg" width="600"/>
+<img src="files/ImpactorWindows03.jpg" width="400"/>
 
 
 In most cases, Windows will notify you that the publisher has not yet been verified. Just press the Run button.
 
 
-<img src="files/ImpactorWindows04.jpg" width="600"/>
+<img src="files/ImpactorWindows04.jpg" width="400"/>
 
 Now that Cydia Impactor is installed & running, you can proceed to common steps.
 
