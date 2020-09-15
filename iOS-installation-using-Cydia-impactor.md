@@ -44,7 +44,9 @@ After you finished setting up your development account, you can proceed to platf
 
 ## Windows steps
 (Windows 7 has been used for this guide. All steps should be very similar when using other Windows versions)
+
 Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads folder for this guide.
+
 You’ll find a zip file with a name beginning with “Impactor”.  Right-click on it and select Extract All.
 
 ## Linux steps
