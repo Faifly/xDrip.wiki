@@ -59,22 +59,37 @@ A small popup will now appear. Press the Extract button.
 
 Windows should automatically open the extracted Cydia Impactor’s folder but if not just double click the newly created folder next to the Cydia Impactor’s zip file you downloaded earlier. Once you’re inside the extracted Cydia Impactor’s folder, double click the application’s file to open it, the one with the wrench icon.
 
-
 <img src="files/ImpactorWindows03.jpg" width="400"/>
 
 
 In most cases, Windows will notify you that the publisher has not yet been verified. Just press the Run button.
 
-
 <img src="files/ImpactorWindows04.jpg" width="400"/>
+
 
 Now that Cydia Impactor is installed & running, you can proceed to common steps.
 
 ## Linux steps
-To be written.
+(Ubuntu 18.04 has been used for this guide)
+
+Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads folder for this guide.
+
+You’ll find a tgz file with a name beginning with “Impactor”.  Right click on it and select Extract Here.
+
 <img src="files/ImpactorLinux1.png" width="400"/>
+
+
+A new folder will be created next to the Cydia Impactor tgz file you just extracted. Open the folder.
+
 <img src="files/ImpactorLinux2.png" width="400"/>
+
+
+Inside you’ll find the Cydia Impactor’s executable file. Double click to open it.
+
 <img src="files/ImpactorLinux3.png" width="400"/>
+
+
+Now that Cydia Impactor is installed & running, you can proceed to common steps.
 
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
