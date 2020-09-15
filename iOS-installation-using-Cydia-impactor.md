@@ -44,10 +44,31 @@ After you finished setting up your development account, you can proceed to platf
 
 ## Windows steps
 (Windows 7 has been used for this guide. All steps should be very similar when using other Windows versions)
+
 Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads folder for this guide
+
 You’ll find a zip file with a name beginning with “Impactor”.  Right-click on it and select Extract All.
 
-<img src="files/ImpactorWindows01.jpg" width="400"/>
+<img src="files/ImpactorWindows01.jpg" width="600"/>
+
+
+A small popup will now appear. Press the Extract button.
+
+<img src="files/ImpactorWindows02.jpg" width="600"/>
+
+
+Windows should automatically open the extracted Cydia Impactor’s folder but if not just double click the newly created folder next to the Cydia Impactor’s zip file you downloaded earlier. Once you’re inside the extracted Cydia Impactor’s folder, double click the application’s file to open it, the one with the wrench icon.
+
+
+<img src="files/ImpactorWindows03.jpg" width="600"/>
+
+
+In most cases, Windows will notify you that the publisher has not yet been verified. Just press the Run button.
+
+
+<img src="files/ImpactorWindows04.jpg" width="600"/>
+
+Now that Cydia Impactor is installed & running, you can proceed to common steps.
 
 ## Linux steps
 To be written.
