@@ -72,6 +72,9 @@ Now that Cydia Impactor is installed & running, you can proceed to common steps.
 
 ## Linux steps
 To be written.
+<img src="files/ImpactorLinux1.jpg" width="400"/>
+<img src="files/ImpactorLinux2.jpg" width="400"/>
+<img src="files/ImpactorLinux3.jpg" width="400"/>
 
 ## macOS steps
 After downloading all the requirements, go to your downloads folder and find `Cydia impactor` installation image:
