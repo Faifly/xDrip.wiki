@@ -67,7 +67,7 @@ In most cases, Windows will notify you that the publisher has not yet been verif
 <img src="files/ImpactorWindows04.jpg" width="400"/>
 
 
-Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Common-steps)..
+Now that Cydia Impactor is installed & running, you can proceed to [сommon steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Common-steps).
 
 ## Linux steps
 (Ubuntu 18.04 has been used for this guide)
