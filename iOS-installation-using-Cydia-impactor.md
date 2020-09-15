@@ -47,6 +47,8 @@ After you finished setting up your development account, you can proceed to platf
 Go to the folder where you’ve downloaded Impactor. We’ll use the Downloads folder for this guide
 You’ll find a zip file with a name beginning with “Impactor”.  Right-click on it and select Extract All.
 
+<img src="files/ImpactorWindows01.jpg" width="400"/>
+
 ## Linux steps
 To be written.
 
