@@ -89,6 +89,7 @@ You might see a couple of prompts, just accept them and `Cydia impactor` will op
 <img src="files/impactor_installation_3.png" width="400"/>
 
 
+## Common steps
 Connect your device via a USB cable. In a couple of seconds it should be displayed in `Cydia impactor`:
 
 <img src="files/impactor_installation_4.png" width="400"/>
