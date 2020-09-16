@@ -1,3 +1,24 @@
 # iOS installation using Xcode
 
-To be written
+This is the recommended method for the advanced users that want to have access to more xDrip features.
+
+Table of contents:
+
+*
+*
+*
+*
+
+## General information
+
+* To install any iOS application on a non-jailbroken iPhone or iPad, you would need your own development account.
+* There are two types of accounts - paid and free. Free accounts last for only 7 days, while paid account lasts for 1 year, but costs $100.
+* To avoid xDrip from stopping working, make sure to renew the certificate before it expires.
+* Always use the same Apple developer account, otherwise you won't be able to update the application.
+* Read this guide till the end, because it contains important information.
+
+## Requirements
+
+* Any macOS device is required to install and re-sign xDrip. If you don't own a Mac you can install a virtual environment. A virtual Mac environment can be installed under Windows and Linux effectively making this method work on all operating systems.
+* xDrip needs to be re-signed before it expires. This can be done in about 1 minute by connecting your device to your PC using a USB cable and re-signing/re-installing xDrip.
+* [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
