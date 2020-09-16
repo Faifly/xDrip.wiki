@@ -38,7 +38,7 @@ You need to go [here](https://developer.apple.com/) and sign in into your Apple 
 
 If you are visiting this site for first time Apple asks you to submit their Developer Agreement.
 
-IMAGE HERE
+<img src="files/DeveloperAccount1.jpg" width="400"/>
 
 
 And that's all for free account. Now you can install Xcode and build xDrip app on your device.
@@ -51,7 +51,7 @@ If you want to experience all xDrip features you need to have paid Apple Develop
 
 On [this](https://developer.apple.com/account/#/welcome) page you can find button that invite you to join Apple Developer Program.
 
-IMAGE
+<img src="files/DeveloperAccount2.jpg" width="400"/>
 
 
 By pressing this button you will be redirected to [this](https://developer.apple.com/programs/) page.
@@ -60,38 +60,42 @@ You can learn here about all benefits you have if you join the program.
 
 To start your enrollment you need to press `Enroll` button at the top right corner.
 
-Image
+<img src="files/DeveloperAccount3.jpg" width="400"/>
 
 
 Then you will be redirected [here](https://developer.apple.com/programs/enroll/).
 
 To start enrollment you need to scroll to the bottom and press `Start Your Enrollment` button.
 
-IMAGE
+<img src="files/DeveloperAccount4.jpg" width="400"/>
 
+<img src="files/DeveloperAccount5.jpg" width="400"/>
 
 Then you need to fill in few field to confirm your personal information.
 
-IMAGE
+<img src="files/DeveloperAccount6.jpg" width="400"/>
 
 
 Then Apple asks you to select your entity type.
 
-IMAGE
+<img src="files/DeveloperAccount7.jpg" width="400"/>
 
 
 Then you need to submit Apple Developer Program License Agreement.
 
-IMAGE
+<img src="files/DeveloperAccount8.jpg" width="400"/>
 
 
 Then Apple propose you to complete your purchase.
 
-IMAGE
+<img src="files/DeveloperAccount9.jpg" width="400"/>
+
 
 By clicking `Purchase` you will be redirected here.
 
-IMAGE
+<img src="files/DeveloperAccount10.jpg" width="400"/>
+
+<img src="files/DeveloperAccount11.jpg" width="400"/>
 
 
 On this page you need to fill in your payment information. After that you will get Apple Developer Program Membership.
