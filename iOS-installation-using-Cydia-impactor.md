@@ -34,10 +34,69 @@ Table of contents:
 Regardless of whether you will use the free approach or the paid approach, you will need an Apple ID. If you don't have it yet, please go [here](https://appleid.apple.com/account#!&page=create) and create an account.
 
 ### Free approach
-To be written
+You need to go [here](https://developer.apple.com/) and sign in into your Apple account.
+
+If you are visiting this site for first time Apple asks you to submit their Developer Agreement.
+
+IMAGE HERE
+
+
+And that's all for free account. Now you can install Xcode and build xDrip app on your device.
+If you want to have more features from xDrip app you can go to [paid approach]() section and complete those steps.
 
 ### Paid approach
-To be written
+You need to complete all steps from [free approach] section to go further.
+
+If you want to experience all xDrip features you need to have paid Apple Developer account.
+
+On [this](https://developer.apple.com/account/#/welcome) page you can find button that invite you to join Apple Developer Program.
+
+IMAGE
+
+
+By pressing this button you will be redirected to [this](https://developer.apple.com/programs/) page.
+
+You can learn here about all benefits you have if you join the program. 
+
+To start your enrollment you need to press `Enroll` button at the top right corner.
+
+Image
+
+
+Then you will be redirected [here](https://developer.apple.com/programs/enroll/).
+
+To start enrollment you need to scroll to the bottom and press `Start Your Enrollment` button.
+
+IMAGE
+
+
+Then you need to fill in few field to confirm your personal information.
+
+IMAGE
+
+
+Then Apple asks you to select your entity type.
+
+IMAGE
+
+
+Then you need to submit Apple Developer Program License Agreement.
+
+IMAGE
+
+
+Then Apple propose you to complete your purchase.
+
+IMAGE
+
+By clicking `Purchase` you will be redirected here.
+
+IMAGE
+
+
+On this page you need to fill in your payment information. After that you will get Apple Developer Program Membership.
+
+And that's all for paid account. Now you can install Xcode and build xDrip app on your device.
 
 ### Next steps
 
