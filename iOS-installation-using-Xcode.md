@@ -22,3 +22,31 @@ Table of contents:
 * Any macOS device is required to install and re-sign xDrip. If you don't own a Mac you can install a virtual environment. A virtual Mac environment can be installed under Windows and Linux effectively making this method work on all operating systems.
 * xDrip needs to be re-signed before it expires. This can be done in about 1 minute by connecting your device to your PC using a USB cable and re-signing/re-installing xDrip.
 * [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
+
+## Prepare Xcode
+
+### Add Apple ID
+
+First of all, you need to add your developer account to Xcode Account.
+You need to go to Preferences -> Accounts and press plus (+) button at the bottom left corner.
+
+IMAGE #1
+
+
+Then select `Apple ID`.
+
+IMAGE #2
+
+
+After that input your developer account credentials.
+In case if you don't have one yet, you can press `Create Apple ID` button and it will redirect you to the apple.com sign up web page.
+
+IMAGE #3
+
+
+After you've logged in you will see your account in the left column here.
+
+IMAGE #4
+
+
+Now you can go to the workspace.
