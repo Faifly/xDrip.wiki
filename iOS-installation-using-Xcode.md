@@ -30,7 +30,7 @@ Table of contents:
 First of all, you need to add your developer account to Xcode Account.
 You need to go to Preferences -> Accounts and press plus (+) button at the bottom left corner.
 
-IMAGE #1
+<img src="files/XcodeAccountSetup1.png" width=400/>
 
 
 Then select `Apple ID`.
