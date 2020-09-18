@@ -4,9 +4,9 @@ This is the recommended method for the advanced users that want to have access t
 
 Table of contents:
 
-*
-*
-*
+* [General information]()
+* [Requirements]()
+* [Prepare Xcode]()
 *
 
 ## General information
