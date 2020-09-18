@@ -30,23 +30,25 @@ Table of contents:
 First of all, you need to add your developer account to Xcode Account.
 You need to go to Preferences -> Accounts and press plus (+) button at the bottom left corner.
 
-<img src="files/XcodeAccountSetup1.png" width=400/>
+<img src="files/XcodeAccountSetup1.png" width=600/>
 
 
 Then select `Apple ID`.
 
-IMAGE #2
+<img src="files/XcodeAccountSetup2.png" width=600/>
 
 
 After that input your developer account credentials.
 In case if you don't have one yet, you can press `Create Apple ID` button and it will redirect you to the apple.com sign up web page.
 
-IMAGE #3
+<img src="files/XcodeAccountSetup3.png" width=600/>
 
 
 After you've logged in you will see your account in the left column here.
 
-IMAGE #4
+<img src="files/XcodeAccountSetup4.png" width=600/>
 
 
 Now you can go to the workspace.
+
+### Xcode workspace setup
