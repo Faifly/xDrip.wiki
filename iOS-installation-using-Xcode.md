@@ -109,18 +109,22 @@ If you see this, you need to go to device Settings -> General -> Device Manageme
 
 
 Select `Apple Development: ...` option.
+
 <img src="files/XcodeWorkspace10.png" width=600/>
 
 
 Select `Trust ...` button.
+
 <img src="files/XcodeWorkspace11.png" width=600/>
 
 
 Select `Trust`.
+
 <img src="files/XcodeWorkspace12.png" width=600/>
 
 
 That's the end.
+
 <img src="files/XcodeWorkspace13.png" width=600/>
 
 
