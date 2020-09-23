@@ -31,6 +31,9 @@ Table of contents:
 First of all, you need to add your developer account to Xcode Account.
 You need to go to Preferences -> Accounts and press plus (+) button at the bottom left corner.
 
+<img src="files/XcodeAccountSetup0.png" width=600/>
+
+
 <img src="files/XcodeAccountSetup1.png" width=600/>
 
 
@@ -60,50 +63,65 @@ Looking at your Downloads folder you should now have a zip file with xDrip-XXX, 
 
 In the folder you need to open a `xDrip.xcodeproj` file.
 
-Image
+<img src="files/XcodeWorkspace1.png" width=600/>
 
 
 System may ask you if you want to open this project. Read the description of the alert and if you trust to the source of the project press `Trust and Open` or if you don't - press `Cancel` and then you can choose another installing option (in this case you can leave this guide).
 
-Image
+<img src="files/XcodeWorkspace2.png" width=600/>
 
 
 Now, when you open the project and have already setted up your Apple ID in Xcode, the first thing you want to do is connect your device to your computer via USB. Now select your device in Xcode. This will allow Xcode to associate your device(s) to your Apple Account so you’re able to run xDrip on it (them). If at any point Xcode asks you if you want to add the device(s) to your account just say yes. Leave your device(s) selected in Xcode during the remaining of the guide.
 
-Image
+<img src="files/XcodeWorkspace3.png" width=600/>
 
-Image
+
+<img src="files/XcodeWorkspace4.png" width=600/>
+
 
 Now make sure you select xDrip from the Project Navigator (1), the Project and Targets List view is activated (2) and the xDrip target is selected (3) and Signing & Capabilities tab selected (4).
 
-Image
+<img src="files/XcodeWorkspace5.png" width=600/>
 
 
 Change the “com.faifly” part of the bundle identifier to something else (1). Change ONLY the “com.faifly” and leave the rest intact “.xDrip”. Normally a reverse domain is used. You can change the “com.faifly” part to net.XXXX, org.XXXX, com.XXXX, where `XXXX` is whatever you want. Change it to whatever you want as long as it’s unique and not used by anyone else. Let’s assume you chose org.imnotwaiting then the complete bundle id should be org.imnotwaiting.xDrip
 After you’ve changed the bundle id select your account under the Team section (2).
 If anything goes wrong look at the status section (3). A suggestion or button will appear that you can use to fix any issues.
 
-Image
+<img src="files/XcodeWorkspace6.png" width=600/>
 
 
 And that all. Now you can build and run xDrip app on your iOS or MacOS device. Just click `play` button in top left corner.
 
-Image
-
-
 After Xcode complete building app it will ask you to unlock your device, if it has a password on lock.
 
-Image
+<img src="files/XcodeWorkspace7.png" width=600/>
 
 
 Then you can see image like this.
 
-Image
+<img src="files/XcodeWorkspace8.png" width=600/>
 
 
 If you see this, you need to go to device Settings -> General -> Device Management. And then few more steps, just follow the screenshots.
 
-Images
+<img src="files/XcodeWorkspace9.png" width=600/>
+
+
+Select `Apple Development: ...` option.
+<img src="files/XcodeWorkspace10.png" width=600/>
+
+
+Select `Trust ...` button.
+<img src="files/XcodeWorkspace11.png" width=600/>
+
+
+Select `Trust`.
+<img src="files/XcodeWorkspace12.png" width=600/>
+
+
+That's the end.
+<img src="files/XcodeWorkspace13.png" width=600/>
 
 
 Now you can run app on your device.
