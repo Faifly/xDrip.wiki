@@ -70,7 +70,7 @@ To start enrollment you need to scroll to the bottom and press `Start Your Enrol
 <img src="files/DeveloperAccount4.png" width="600"/>
 
 
-<img src="files/DeveloperAccount5.png" width=600"/>
+<img src="files/DeveloperAccount5.png" width="600"/>
 
 
 Then you need to fill in few field to confirm your personal information.
