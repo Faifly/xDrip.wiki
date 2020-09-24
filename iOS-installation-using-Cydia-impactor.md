@@ -45,7 +45,7 @@ And that's all for free account. Now you can install Xcode and build xDrip app o
 If you want to have more features from xDrip app you can go to [paid approach]() section and complete those steps.
 
 ### Paid approach
-You need to complete all steps from [free approach] section to go further.
+You need to complete all steps from [free approach]() section to go further.
 
 If you want to experience all xDrip features you need to have paid Apple Developer account.
 
