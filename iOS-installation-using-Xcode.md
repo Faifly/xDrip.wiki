@@ -4,9 +4,9 @@ This is the recommended method for the advanced users that want to have access t
 
 Table of contents:
 
-* [General information](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#general-information)
-* [Requirements](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#requirements)
-* [Prepare Xcode](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#prepare-xcode)
+* [General information](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#general-information).
+* [Requirements](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#requirements).
+* [Prepare Xcode](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#prepare-xcode).
 
 ## General information
 
