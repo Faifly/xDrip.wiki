@@ -7,7 +7,6 @@ Table of contents:
 * [General information](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#general-information)
 * [Requirements](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#requirements)
 * [Prepare Xcode](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Xcode#prepare-xcode)
-*
 
 ## General information
 
@@ -71,7 +70,7 @@ System may ask you if you want to open this project. Read the description of the
 <img src="files/XcodeWorkspace2.png" width=600/>
 
 
-Now, when you open the project and have already setted up your Apple ID in Xcode, the first thing you want to do is connect your device to your computer via USB. Now select your device in Xcode. This will allow Xcode to associate your device(s) to your Apple Account so you’re able to run xDrip on it (them). If at any point Xcode asks you if you want to add the device(s) to your account just say yes. Leave your device(s) selected in Xcode during the remaining of the guide.
+Now, when you open the project and have already set up your Apple ID in Xcode, the first thing you want to do is connect your device to your computer via USB. Now select your device in Xcode. This will allow Xcode to associate your device(s) to your Apple Account so you’re able to run xDrip on it (them). If at any point Xcode asks you if you want to add the device(s) to your account just say yes. Leave your device(s) selected in Xcode during the remaining of the guide.
 
 <img src="files/XcodeWorkspace3.png" width=600/>
 
