@@ -104,27 +104,27 @@ Then you can see image like this.
 
 If you see this, you need to go to device Settings -> General -> Device Management. And then few more steps, just follow the screenshots.
 
-<img src="files/XcodeWorkspace9.png" height=600/>
+<img src="files/XcodeWorkspace9.png" width=300/>
 
 
 Select `Apple Development: ...` option.
 
-<img src="files/XcodeWorkspace10.png" height=600/>
+<img src="files/XcodeWorkspace10.png" width=300/>
 
 
 Select `Trust ...` button.
 
-<img src="files/XcodeWorkspace11.PNG" height=600/>
+<img src="files/XcodeWorkspace11.PNG" width=300/>
 
 
 Select `Trust`.
 
-<img src="files/XcodeWorkspace12.PNG" height=600/>
+<img src="files/XcodeWorkspace12.PNG" width=300/>
 
 
 That's the end.
 
-<img src="files/XcodeWorkspace13.PNG" height=600/>
+<img src="files/XcodeWorkspace13.PNG" width=300/>
 
 
 Congratulations, now you can run app on your device.
