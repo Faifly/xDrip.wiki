@@ -11,7 +11,7 @@ Table of contents:
 ## General information
 
 * To install any iOS application on a non-jailbroken iPhone or iPad, you would need your own development account.
-* There are two types of accounts - paid and free. Certificates for free accounts last for only 7 days, while for paid account lasts for 1 year, but this accounts costs $100 per year.
+* There are two types of accounts - paid and free. Certificates for a free account last for only 7 days, while for a paid account last for 1 year that cost $100 per year.
 * To avoid xDrip from stopping working, make sure to renew the certificate before it expires.
 * Always use the same Apple developer account, otherwise you won't be able to update the application.
 * Read this guide till the end, because it contains important information.
