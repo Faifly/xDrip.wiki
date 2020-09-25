@@ -9,7 +9,7 @@ Table of contents:
 * [Windows steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Windows-steps).
 * [Linux steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#Linux-steps).
 * [macOS steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#macOS-steps).
-* [Cydia Impactor common steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#cydia-impactor-common-steps)
+* [Cydia Impactor common steps](https://github.com/Faifly/xDrip/wiki/iOS-installation-using-Cydia-impactor#cydia-impactor-common-steps).
 
 ## General information
 
